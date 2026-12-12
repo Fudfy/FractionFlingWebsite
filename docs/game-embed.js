@@ -5,8 +5,8 @@ gameButton.addEventListener("click", () => {
 	gameFrame.className = "game-frame";
 	gameFrame.src = "GameBuild/Fraction_Fling_web.html";
 	gameFrame.title = "Fraction Fling game";
-	gameFrame.width = "1156";
-	gameFrame.height = "647";
+	gameFrame.width = "100%";
+	gameFrame.height = "100%";
 	gameFrame.allowFullscreen = true;
 
 	gameButton.closest("section").replaceChildren(gameFrame);
